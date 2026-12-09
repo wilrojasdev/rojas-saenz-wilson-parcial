@@ -13,6 +13,16 @@ Aplicación web en React + Vite (JavaScript) con Firebase Firestore. Cuando un e
 - `src/components/FormularioIncidente.jsx`: pide los datos y guarda el reporte en `reporte_fallas`.
 - `src/components/ListaReportes.jsx`: muestra en vivo los reportes de la sala elegida.
 
+## Sitio publicado
+
+https://wilrojasdev.github.io/rojas-saenz-wilson-parcial/
+
+Se publica en GitHub Pages desde la rama `gh-pages`. Para actualizar el sitio:
+
+```bash
+npm run deploy
+```
+
 ## Ejecutar
 
 ```bash
